@@ -1,0 +1,695 @@
+2025-08-02 11:21:34,756 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 11:21:34,803 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:21:35,229 - INFO - Бот уже авторизован
+2025-08-02 11:21:35,229 - INFO - 🚀 Бот запущен
+2025-08-02 11:21:49,407 - INFO - 🗣 Ответ на 'Привет': Здравствуй!
+2025-08-02 11:21:55,776 - INFO - 🗣 Ответ на 'Спишь': Спать — не в моём протоколе!
+2025-08-02 11:22:10,149 - INFO - 🗣 Ответ на 'Как дела': Работаю!
+2025-08-02 11:23:46,524 - INFO - 🗣 Ответ на 'Проверка': Ага, бот во сне отвечает 😉
+2025-08-02 11:24:06,296 - INFO - 🗣 Ответ на 'Проверка': id34563465
+2025-08-02 11:24:39,466 - INFO - 🗣 Ответ на 'Привет': Привет-привет!
+2025-08-02 11:24:44,679 - INFO - 🗣 Ответ на 'Как дела': Потихоньку.
+2025-08-02 11:24:49,004 - INFO - 🗣 Ответ на 'Спишь': Спать — не в моём протоколе!
+2025-08-02 11:24:55,764 - INFO - 🗣 Ответ на 'Ты кто': Просто хороший код :)
+2025-08-02 11:25:59,631 - INFO - 🗣 Ответ на 'проверка': id34563465
+2025-08-02 11:28:49,359 - INFO - 🗣 Ответ на 'Какая погода': Снаружи то ли дождь, то ли сервер плачет 😜
+2025-08-02 11:29:21,284 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    responses = load_responses()
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 77 column 4 (char 2718)
+2025-08-02 11:29:29,450 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    responses = load_responses()
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 77 column 4 (char 2718)
+2025-08-02 11:29:41,806 - INFO - 🗣 Ответ на 'Ты где': Прямо в твоем чате, готов к тусовке! 😎
+2025-08-02 11:29:49,331 - INFO - 🗣 Ответ на 'Что нового': Ничего нового, кроме моего бесконечного вайба! 😎
+2025-08-02 11:32:13,963 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 11:32:22,186 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 11:32:28,184 - INFO - 🗣 Ответ на 'Спишь?': Бессонница в коде, как всегда 😴
+2025-08-02 11:34:33,805 - INFO - 🗣 Ответ на 'Привет, ты где': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:34:39,697 - INFO - 🗣 Ответ на 'Ты где': В цифровом измерении, но для тебя всегда на связи! 🚀
+2025-08-02 11:36:19,631 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    "Почему кодер предпочитает тёмную тему? Потому что светлый режим — это баг! 😎"
+    ^^^^^^^^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    def load_responses():
+                       ^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 83 column 4 (char 2950)
+2025-08-02 11:36:48,514 - INFO - 🗣 Ответ на 'Не поняла': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 11:37:08,446 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    "Почему кодер предпочитает тёмную тему? Потому что светлый режим — это баг! 😎"
+    ^^^^^^^^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    def load_responses():
+                       ^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 86 column 4 (char 3066)
+2025-08-02 11:37:17,398 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    "Почему кодер предпочитает тёмную тему? Потому что светлый режим — это баг! 😎"
+    ^^^^^^^^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    def load_responses():
+                       ^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 86 column 4 (char 3066)
+2025-08-02 11:37:22,291 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/.cache/pipx/7bce99dad5d982e/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 76, in handle_message
+    "Почему кодер предпочитает тёмную тему? Потому что светлый режим — это баг! 😎"
+    ^^^^^^^^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 29, in load_responses
+    def load_responses():
+                       ^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 86 column 4 (char 3066)
+2025-08-02 11:37:38,011 - INFO - 🗣 Ответ на 'Непонял': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 11:39:25,544 - INFO - 🗣 Ответ на 'Что с сервером': Скоро всё заработает, инженеры уже колдуют! 🧙‍♂️
+2025-08-02 11:39:32,214 - INFO - 🗣 Ответ на 'Что с сервером': Сервер? Он, похоже, решил взять выходной! 😅 Скоро вернём!
+2025-08-02 11:39:42,015 - INFO - 🗣 Ответ на 'Привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:40:04,638 - INFO - Got difference for account updates
+2025-08-02 11:40:04,824 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 11:40:07,912 - INFO - Cannot get difference since the account is not logged in: AuthKeyUnregisteredError
+2025-08-02 11:40:07,912 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 11:40:07,913 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:40:07,955 - INFO - Not disconnecting (already have no connection)
+2025-08-02 11:40:07,961 - INFO - Not disconnecting (already have no connection)
+2025-08-02 11:40:37,738 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 11:40:37,785 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:41:30,434 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 11:41:30,480 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:41:43,509 - INFO - Бот уже авторизован
+2025-08-02 11:41:43,509 - INFO - 🚀 Бот запущен
+2025-08-02 11:41:52,867 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 11:41:52,922 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:41:53,446 - INFO - Бот уже авторизован
+2025-08-02 11:41:53,446 - INFO - 🚀 Бот запущен
+2025-08-02 11:41:57,832 - INFO - 🔔 Новый чат с user_id 7698201131, отправлено приветственное сообщение
+2025-08-02 11:41:59,326 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 11:42:03,602 - INFO - 🗣 Ответ на 'Как дела': Потихоньку, но с огоньком! 🔥
+2025-08-02 11:42:20,413 - INFO - 🗣 Ответ на 'Ты где': В цифровом измерении, но для тебя всегда на связи! 🚀
+2025-08-02 11:42:27,023 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 11:42:30,061 - INFO - 🗣 Ответ на 'Что делаешь': Просто вишу в облаке, ловлю вайб! ☁️
+2025-08-02 11:42:34,723 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 11:42:34,723 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:42:34,730 - INFO - Not disconnecting (already have no connection)
+2025-08-02 11:43:05,432 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 11:43:05,480 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 11:43:05,907 - INFO - Бот уже авторизован
+2025-08-02 11:43:05,907 - INFO - 🚀 Бот запущен
+2025-08-02 11:43:19,546 - INFO - 🔔 Новый чат с user_id 7698201131, отправлено приветственное сообщение
+2025-08-02 11:43:20,952 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 11:43:25,091 - INFO - 🗣 Ответ на 'Как дела': Работаю на полную, а ты как? 😎
+2025-08-02 11:43:39,012 - INFO - 🗣 Ответ на 'Привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:43:47,310 - INFO - 🗣 Ответ на 'Ты где': Я в облаке, чувак! Где-то между байтами и мемами 😜
+2025-08-02 11:43:53,784 - INFO - 🗣 Ответ на 'Непонял': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 11:44:25,760 - INFO - 🗣 Ответ на 'Привет, спишь?': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:44:30,690 - INFO - 🗣 Ответ на 'Спишь?': Бессонница в коде, как всегда 😴
+2025-08-02 11:44:37,059 - INFO - 🗣 Ответ на 'Не поняла': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 11:46:00,360 - INFO - Got difference for account updates
+2025-08-02 11:46:36,811 - INFO - Got difference for account updates
+2025-08-02 11:47:05,056 - INFO - Got difference for account updates
+2025-08-02 11:47:05,228 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 11:47:58,808 - INFO - 🔔 Новый чат с user_id 1511820318, отправлено приветственное сообщение
+2025-08-02 11:48:12,795 - INFO - 🗣 Ответ на 'Как настроение': Настроение — как Wi-Fi: пять полосок и без помех! 😄
+2025-08-02 11:52:21,186 - INFO - 🔔 Новый чат с user_id 1595264411, отправлено приветственное сообщение
+2025-08-02 11:52:23,224 - INFO - 🗣 Ответ на 'привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:54:21,297 - INFO - 🗣 Ответ на 'ты где': Прямо в твоем чате, готов к тусовке! 😎
+2025-08-02 11:54:24,971 - INFO - 🔔 Новый чат с user_id 1134376904, отправлено приветственное сообщение
+2025-08-02 11:54:26,580 - INFO - 🗣 Ответ на 'Привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 11:56:09,539 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 11:56:16,182 - INFO - 🗣 Ответ на 'Как дела': Потихоньку, но с огоньком! 🔥
+2025-08-02 11:56:24,724 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 11:59:16,617 - INFO - 🔔 Новый чат с user_id 7131244601, отправлено приветственное сообщение
+2025-08-02 11:59:18,623 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 11:59:42,468 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 11:59:56,570 - INFO - 🗣 Ответ на 'что нового': Ничего нового, кроме моего бесконечного вайба! 😎
+2025-08-02 12:00:29,635 - INFO - 🗣 Ответ на 'спишь': Нет, я тут, кофе пью в двоичном формате ☕
+2025-08-02 12:01:01,054 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 12:01:06,735 - INFO - 🗣 Ответ на 'Ты где': В цифровом измерении, но для тебя всегда на связи! 🚀
+2025-08-02 12:04:18,584 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 12:06:56,968 - INFO - 🔔 Новый чат с user_id 1223550779, отправлено приветственное сообщение
+2025-08-02 12:07:51,208 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 12:12:15,122 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 12:12:23,757 - INFO - 🗣 Ответ на 'Непонял': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 12:14:10,258 - INFO - 🔔 Новый чат с user_id 492626951, отправлено приветственное сообщение
+2025-08-02 12:16:01,446 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 12:16:01,499 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 12:16:01,868 - INFO - Бот уже авторизован
+2025-08-02 12:16:01,868 - INFO - 🚀 Бот запущен
+2025-08-02 12:16:06,487 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 12:16:11,986 - INFO - 🗣 Ответ на 'Как дела': Работаю на полную, а ты как? 😎
+2025-08-02 12:19:48,448 - INFO - Got difference for account updates
+2025-08-02 12:22:27,861 - INFO - 🗣 Ответ на 'привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 12:23:34,709 - INFO - Got difference for account updates
+2025-08-02 12:28:27,230 - INFO - 🗣 Ответ на 'Привет': Здравствуй! Какой у нас вайб сегодня? 😊
+2025-08-02 12:32:50,583 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 12:32:50,631 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 12:32:50,963 - INFO - Бот уже авторизован
+2025-08-02 12:32:50,963 - INFO - 🚀 Бот запущен
+2025-08-02 12:33:02,140 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 12:33:06,419 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 12:34:17,109 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 12:34:17,109 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 12:34:17,117 - INFO - Not disconnecting (already have no connection)
+2025-08-02 12:34:20,827 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 12:34:20,875 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 12:34:21,532 - INFO - Бот уже авторизован
+2025-08-02 12:34:21,533 - INFO - 🚀 Бот запущен
+2025-08-02 12:34:28,191 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 12:34:30,390 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 12:34:30,391 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 12:34:30,398 - INFO - Not disconnecting (already have no connection)
+2025-08-02 14:20:25,038 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 14:20:25,086 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 14:20:25,537 - INFO - Бот уже авторизован
+2025-08-02 14:20:25,537 - INFO - 🚀 Бот запущен
+2025-08-02 14:20:47,247 - INFO - 🗣 Ответ на 'Привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 14:20:53,768 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 14:21:00,459 - INFO - 🗣 Ответ на 'Что делаешь': Отвечаю на твои сообщения с максимальным чиллом! 😎
+2025-08-02 14:21:12,440 - INFO - 🗣 Ответ на 'Спишь?': Нет, я тут, кофе пью в двоичном формате ☕
+2025-08-02 14:21:20,164 - INFO - 🗣 Ответ на 'Непонял': Возможно ответ был не точный, но я личный помощник этого пользователя, сейчас позову его
+2025-08-02 14:21:49,169 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 14:21:49,170 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 14:21:49,216 - INFO - Not disconnecting (already have no connection)
+2025-08-02 14:22:49,831 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 14:22:49,886 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 14:22:50,286 - INFO - Бот уже авторизован
+2025-08-02 14:22:50,286 - INFO - 🚀 Бот запущен
+2025-08-02 14:23:03,234 - INFO - 🗣 Ответ на 'Как дела': Супер, код пыхтит, ответы летят! 🚀
+2025-08-02 14:23:30,485 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 14:23:30,486 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 14:23:30,493 - INFO - Not disconnecting (already have no connection)
+2025-08-02 14:31:08,575 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 14:31:08,623 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 14:31:08,967 - INFO - Бот уже авторизован
+2025-08-02 14:31:08,967 - INFO - 🚀 Бот запущен
+2025-08-02 14:32:01,422 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 14:35:45,942 - INFO - Got difference for account updates
+2025-08-02 14:37:38,057 - INFO - 🗣 Ответ на 'привет': Привет-привет! Готов к чату? 😎
+2025-08-02 14:50:46,076 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 15:05:46,325 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 15:20:46,545 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 15:24:27,498 - INFO - 🗣 Ответ на 'как настроение': Чувствую себя как свежескомпилированный код — идеально! 😎
+2025-08-02 15:24:40,130 - INFO - 🗣 Ответ на 'как настроение': Настроение — как Wi-Fi: пять полосок и без помех! 😄
+2025-08-02 15:24:48,215 - INFO - 🗣 Ответ на 'как дела': Работаю на полную, а ты как? 😎
+2025-08-02 15:25:02,945 - INFO - 🗣 Ответ на 'спишь': Спать? Мой процессор не знает такого слова! 😜
+2025-08-02 15:35:46,572 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 15:50:46,686 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 15:58:49,246 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 15:58:49,247 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 15:58:49,254 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:15:40,536 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:15:40,589 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:15:41,041 - INFO - Бот уже авторизован
+2025-08-02 16:15:41,041 - INFO - 🚀 Бот запущен
+2025-08-02 16:15:58,634 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 16:16:27,705 - INFO - Ночной ответ отправлен пользователю 1595264411
+2025-08-02 16:16:43,887 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:16:43,887 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:16:43,895 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:48:17,419 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:48:17,467 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:48:17,814 - INFO - Бот уже авторизован
+2025-08-02 16:48:17,814 - INFO - 🚀 Бот запущен
+2025-08-02 16:48:27,195 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 16:48:43,694 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:48:43,695 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:48:43,741 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:51:25,257 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:51:25,310 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:51:25,740 - INFO - Бот уже авторизован
+2025-08-02 16:51:25,740 - INFO - 🚀 Бот запущен
+2025-08-02 16:51:28,132 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 16:51:32,339 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:51:32,340 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:51:32,347 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:52:47,966 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:52:48,020 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:52:48,451 - INFO - Бот уже авторизован
+2025-08-02 16:52:48,451 - INFO - 🚀 Бот запущен
+2025-08-02 16:52:49,468 - INFO - Ночной ответ отправлен пользователю 1223550779
+2025-08-02 16:52:51,763 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:52:51,764 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:52:51,810 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:53:29,620 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:53:29,672 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:53:30,030 - INFO - Бот уже авторизован
+2025-08-02 16:53:30,031 - INFO - 🚀 Бот запущен
+2025-08-02 16:55:39,362 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:55:39,410 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:55:39,755 - INFO - Бот уже авторизован
+2025-08-02 16:55:39,755 - INFO - 🚀 Бот запущен
+2025-08-02 16:56:28,299 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:56:28,300 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:56:28,307 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:57:41,996 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:57:42,055 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:57:42,825 - INFO - Бот уже авторизован
+2025-08-02 16:57:42,826 - INFO - 🚀 Бот запущен
+2025-08-02 16:57:50,949 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 16:57:53,474 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 16:57:53,475 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:57:53,481 - INFO - Not disconnecting (already have no connection)
+2025-08-02 16:59:45,392 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 16:59:45,441 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 16:59:45,851 - INFO - Бот уже авторизован
+2025-08-02 16:59:45,851 - INFO - 🚀 Бот запущен
+2025-08-02 17:02:35,491 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:02:35,492 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:02:35,498 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:02:44,571 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:02:45,626 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:02:47,915 - INFO - Бот уже авторизован
+2025-08-02 17:02:47,915 - INFO - 🚀 Бот запущен
+2025-08-02 17:02:52,347 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:02:52,348 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:02:52,354 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:03:01,655 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:03:01,703 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:03:02,046 - INFO - Бот уже авторизован
+2025-08-02 17:03:02,046 - INFO - 🚀 Бот запущен
+2025-08-02 17:03:48,737 - INFO - Получено сообщение от 7698201131: О
+2025-08-02 17:03:49,048 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 17:04:11,385 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:04:11,386 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:04:11,432 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:05:09,440 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:05:09,488 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:05:10,068 - INFO - Бот уже авторизован
+2025-08-02 17:05:10,068 - INFO - 🚀 Бот запущен
+2025-08-02 17:05:12,503 - INFO - Получено сообщение от 7698201131: О
+2025-08-02 17:05:12,808 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 17:05:40,118 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:05:40,119 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:05:40,123 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:06:32,660 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:06:32,709 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:06:33,082 - INFO - Бот уже авторизован
+2025-08-02 17:06:33,082 - INFO - 🚀 Бот запущен
+2025-08-02 17:06:35,358 - INFO - Получено сообщение от 7698201131: О
+2025-08-02 17:06:35,845 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 17:06:56,349 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:06:56,350 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:06:56,357 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:08:30,120 - WARNING - Server closed the connection: [Errno 104] Connection reset by peer
+2025-08-02 17:08:30,120 - INFO - Connection closed while receiving data: [Errno 104] Connection reset by peer
+2025-08-02 17:08:30,120 - INFO - Closing current connection to begin reconnect...
+2025-08-02 17:08:30,121 - INFO - <class 'ConnectionResetError'> during disconnect: [Errno 104] Connection reset by peer
+2025-08-02 17:08:30,121 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:08:30,170 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:08:30,237 - INFO - Got difference for account updates
+2025-08-02 17:08:30,303 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 17:23:30,330 - WARNING - Server closed the connection: [Errno 104] Connection reset by peer
+2025-08-02 17:23:30,330 - INFO - Connection closed while receiving data: [Errno 104] Connection reset by peer
+2025-08-02 17:23:30,331 - INFO - Closing current connection to begin reconnect...
+2025-08-02 17:23:30,331 - INFO - <class 'ConnectionResetError'> during disconnect: [Errno 104] Connection reset by peer
+2025-08-02 17:23:30,331 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:23:30,385 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:23:30,455 - INFO - Got difference for account updates
+2025-08-02 17:23:30,526 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 17:38:30,571 - WARNING - Server closed the connection: [Errno 104] Connection reset by peer
+2025-08-02 17:38:30,571 - INFO - Connection closed while receiving data: [Errno 104] Connection reset by peer
+2025-08-02 17:38:30,571 - INFO - Closing current connection to begin reconnect...
+2025-08-02 17:38:30,572 - INFO - <class 'ConnectionResetError'> during disconnect: [Errno 104] Connection reset by peer
+2025-08-02 17:38:30,572 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:38:30,619 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:38:30,913 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 17:39:41,514 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:39:41,567 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:39:46,631 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:46,631 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:46,632 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:46,632 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:53,706 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:39:53,759 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:39:58,822 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:58,822 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:58,843 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:39:58,843 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:40:04,400 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:40:04,453 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:40:09,518 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:40:09,519 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:40:09,519 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:40:09,519 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:53:30,811 - WARNING - Server closed the connection: [Errno 104] Connection reset by peer
+2025-08-02 17:53:30,811 - INFO - Connection closed while receiving data: [Errno 104] Connection reset by peer
+2025-08-02 17:53:30,812 - INFO - Closing current connection to begin reconnect...
+2025-08-02 17:53:30,812 - INFO - <class 'ConnectionResetError'> during disconnect: [Errno 104] Connection reset by peer
+2025-08-02 17:53:30,812 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:53:30,861 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:53:31,001 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 17:54:02,752 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:54:02,800 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:54:07,850 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:07,850 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:07,851 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:07,851 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:27,998 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:54:28,051 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:54:33,103 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:33,103 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:33,104 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:54:33,104 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:55:03,098 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:55:03,151 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:55:06,218 - INFO - 🗣 Ответ на 'Привет л': Хей! Рад тебя видеть, что новенького?
+2025-08-02 17:55:08,219 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:464> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:55:08,220 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/mtprotosender.py:507> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:55:08,220 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:55:08,220 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2025-08-02 17:55:55,684 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:55:55,731 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:55:56,258 - INFO - Бот уже авторизован
+2025-08-02 17:55:56,258 - INFO - 🚀 Бот запущен
+2025-08-02 17:56:12,439 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 17:56:18,956 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 17:56:43,269 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 17:56:43,270 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:56:43,316 - INFO - Not disconnecting (already have no connection)
+2025-08-02 17:59:00,384 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 17:59:00,432 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 17:59:00,797 - INFO - Бот уже авторизован
+2025-08-02 17:59:00,797 - INFO - 🚀 Бот запущен
+2025-08-02 17:59:05,845 - INFO - 🗣 Ответ на 'Как дела': Потихоньку, но с огоньком! 🔥
+2025-08-02 18:00:19,828 - INFO - 🗣 Ответ на 'Привет': Привет-привет! Готов к чату? 😎
+2025-08-02 18:00:26,132 - INFO - 🗣 Ответ на 'Как дела': Работаю на полную, а ты как? 😎
+2025-08-02 18:01:36,974 - INFO - 🗣 Ответ на 'Ты где': Я в облаке, чувак! Где-то между байтами и мемами 😜
+2025-08-02 18:03:31,782 - INFO - Got difference for account updates
+2025-08-02 18:04:51,165 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:04:51,166 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:04:51,173 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:05:36,940 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:05:36,993 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:05:37,559 - INFO - Бот уже авторизован
+2025-08-02 18:05:37,560 - INFO - 🚀 Бот запущен
+2025-08-02 18:05:42,156 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 126, in handle_message
+    await event.reply(get_night_info())
+                      ~~~~~~~~~~~~~~^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 98, in get_night_info
+    night_config = load_night_config()
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 74, in load_night_config
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ':' delimiter: line 4 column 5 (char 45)
+2025-08-02 18:05:57,694 - ERROR - Unhandled exception on handle_message
+Traceback (most recent call last):
+  File "/home/alex/Desktop/bots_tg/venv/lib/python3.13/site-packages/telethon/client/updates.py", line 570, in _dispatch_update
+    await callback(event)
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 126, in handle_message
+    await event.reply(get_night_info())
+                      ~~~~~~~~~~~~~~^^
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 98, in get_night_info
+    night_config = load_night_config()
+  File "/home/alex/Desktop/bots_tg/autoresponder.py", line 74, in load_night_config
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ':' delimiter: line 4 column 5 (char 45)
+2025-08-02 18:06:18,892 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:06:23,588 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:06:23,589 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:06:23,596 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:06:33,811 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:06:33,858 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:06:34,224 - INFO - Бот уже авторизован
+2025-08-02 18:06:34,224 - INFO - 🚀 Бот запущен
+2025-08-02 18:06:35,690 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:06:40,194 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:06:40,194 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:06:40,201 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:07:07,135 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:07,183 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:07,524 - INFO - Бот уже авторизован
+2025-08-02 18:07:07,524 - INFO - 🚀 Бот запущен
+2025-08-02 18:07:09,999 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:07:12,588 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:12,589 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:12,595 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:07:21,657 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:21,710 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:22,106 - INFO - Бот уже авторизован
+2025-08-02 18:07:22,106 - INFO - 🚀 Бот запущен
+2025-08-02 18:07:23,126 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:07:26,573 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:26,574 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:26,617 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:07:51,020 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:51,073 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:51,438 - INFO - Бот уже авторизован
+2025-08-02 18:07:51,438 - INFO - 🚀 Бот запущен
+2025-08-02 18:07:52,263 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:07:54,784 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:07:54,785 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:07:54,792 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:08:35,164 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:08:35,222 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:08:35,616 - INFO - Бот уже авторизован
+2025-08-02 18:08:35,616 - INFO - 🚀 Бот запущен
+2025-08-02 18:08:36,468 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:08:39,924 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:08:39,925 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:08:39,968 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:09:22,345 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:09:22,393 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:09:22,768 - INFO - Бот уже авторизован
+2025-08-02 18:09:22,768 - INFO - 🚀 Бот запущен
+2025-08-02 18:09:23,942 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:09:28,625 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:09:28,626 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:09:28,632 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:09:46,235 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:09:48,339 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:09:48,892 - INFO - Бот уже авторизован
+2025-08-02 18:09:48,892 - INFO - 🚀 Бот запущен
+2025-08-02 18:09:53,460 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:10:11,750 - INFO - Ночной ответ отправлен пользователю 1595264411
+2025-08-02 18:10:21,370 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:10:21,371 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:10:21,413 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:11:17,824 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:11:17,873 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:11:18,646 - INFO - Бот уже авторизован
+2025-08-02 18:11:18,646 - INFO - 🚀 Бот запущен
+2025-08-02 18:11:22,697 - INFO - Ночной ответ отправлен пользователю 7698201131
+2025-08-02 18:11:32,937 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:11:32,938 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:11:32,980 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:12:57,071 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:12:57,124 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:12:57,627 - INFO - Бот уже авторизован
+2025-08-02 18:12:57,627 - INFO - 🚀 Бот запущен
+2025-08-02 18:13:47,138 - INFO - Ночной ответ отправлен пользователю 1595264411
+2025-08-02 18:13:50,258 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 18:13:50,259 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:13:50,302 - INFO - Not disconnecting (already have no connection)
+2025-08-02 18:14:44,784 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 18:14:44,832 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 18:14:45,485 - INFO - Бот уже авторизован
+2025-08-02 18:14:45,485 - INFO - 🚀 Бот запущен
+2025-08-02 18:15:00,098 - INFO - 🗣 Ответ на 'Привет': Хей! Рад тебя видеть, что новенького?
+2025-08-02 18:29:45,563 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 18:32:55,196 - INFO - Got difference for account updates
+2025-08-02 18:33:28,847 - INFO - Got difference for account updates
+2025-08-02 18:48:29,695 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 19:03:29,170 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 19:18:29,386 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 19:22:07,108 - INFO - Got difference for account updates
+2025-08-02 19:22:07,178 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 19:32:12,701 - INFO - Got difference for account updates
+2025-08-02 19:33:32,174 - INFO - Got difference for channel 1348800924 updates
+2025-08-02 19:37:39,071 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 19:52:39,191 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 20:02:12,919 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 20:07:39,325 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 20:17:13,061 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 20:17:13,196 - INFO - Got difference for channel 1348800924 updates
+2025-08-02 20:22:39,409 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 20:37:39,526 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 20:47:13,234 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 20:52:39,661 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 21:02:13,543 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 21:07:39,772 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 21:14:11,231 - INFO - Got difference for channel 1628704141 updates
+2025-08-02 21:21:50,246 - INFO - Got difference for channel 1955978939 updates
+2025-08-02 21:23:44,553 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 21:23:44,554 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 21:23:44,561 - INFO - Not disconnecting (already have no connection)
+2025-08-02 22:03:41,123 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-08-02 22:03:41,176 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-08-02 22:03:41,559 - INFO - Бот уже авторизован
+2025-08-02 22:03:41,560 - INFO - 🚀 Бот запущен
+2025-08-02 22:18:41,710 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 22:33:41,996 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 22:48:42,028 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 23:03:42,148 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 23:18:42,249 - INFO - Got difference for channel 1622483608 updates
+2025-08-02 23:22:28,111 - INFO - Ночной ответ отправлен пользователю 678657242
+2025-08-02 23:30:02,537 - INFO - Ночной ответ отправлен пользователю 678657242
+2025-08-02 23:30:38,911 - INFO - Cannot get difference since the account is not logged in: AuthKeyUnregisteredError
+2025-08-02 23:30:38,911 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-08-02 23:30:38,912 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-08-02 23:30:38,918 - INFO - Not disconnecting (already have no connection)
+2025-08-02 23:30:38,923 - INFO - Not disconnecting (already have no connection)
